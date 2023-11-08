@@ -22,5 +22,5 @@ See More (coming soon)
 ## For developers
 
 - Summary of third-party libraries used in this project (coming soon)
-- TODO list
+- [[TODO list|TODO]]
 - Sphinx documentation (eventually?)
