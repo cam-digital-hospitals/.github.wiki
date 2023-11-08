@@ -21,6 +21,6 @@ See More (coming soon)
 
 ## For developers
 
-- Summary of third-party libraries used in this project (coming soon)
+- [[Summary of third-party libraries used in this project|Third_party_libs]]
 - [[TODO list|TODO]]
 - Sphinx documentation (eventually?)
