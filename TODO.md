@@ -34,8 +34,8 @@
 
 ### Simulation
 
-- [ ] Implement simulation runs properly, with confidence intervals
-- [ ] Implement initial simulation state
+- [ ] Implement multiple simulation runs properly, with confidence intervals
+- [ ] Implement initial simulation state (🔴 next task for Yin-Chi)
     - Current WIP code is in [yinchi: cuh-dashboards2/mock_specimens/](https://github.com/yinchi/cuh-dashboards2/tree/main/mock_specimens)
 - [ ] Implement travel time logic
     - Randomly assign cut-up room for the cut-up stage
