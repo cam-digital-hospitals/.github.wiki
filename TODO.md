@@ -35,10 +35,10 @@
 ### Simulation
 
 - [ ] Implement multiple simulation runs properly, with confidence intervals
-- [ ] Implement initial simulation state (🔴 next task for Yin-Chi)
+- [ ] Implement initial simulation state
     - [x] Using mock specimens based on given counts
     - [ ] Using actual specimen data from a table
-- [ ] Implement travel time logic
+- [ ] Implement travel time logic (🔴 next task for Yin-Chi)
     - Randomly assign cut-up room for the cut-up stage
 
 ### New modules
