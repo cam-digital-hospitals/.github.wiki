@@ -16,7 +16,7 @@
     - [ ] Add "Download config file" column
     - Add tool tip to "Progress" column header (on a ? icon) with text "Replications completed / Total replications"
 - **Single Scenario Results** pages
-    - [ ] Complete code to populate plot grids (e.g. Util. by resource)
+    - [x] Complete code to populate plot grids (e.g. Util. by resource)
     - [ ] Select default plot widths based on initial viewport size
 - [ ] **Pages** and **REST API** implementation for **Multi-Scenario Analyses**
 - [ ] Dash AG Grid component for showing sim results --  add auto-refresh with `dcc.Interval`
@@ -36,7 +36,8 @@
 
 - [ ] Implement multiple simulation runs properly, with confidence intervals
 - [ ] Implement initial simulation state (🔴 next task for Yin-Chi)
-    - Current WIP code is in [yinchi: cuh-dashboards2/mock_specimens/](https://github.com/yinchi/cuh-dashboards2/tree/main/mock_specimens)
+    - [x] Using mock specimens based on given counts
+    - [ ] Using actual specimen data from a table
 - [ ] Implement travel time logic
     - Randomly assign cut-up room for the cut-up stage
 
